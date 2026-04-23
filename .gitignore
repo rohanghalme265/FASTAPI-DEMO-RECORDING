@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+fastapi/
+.env
+node_modules/
