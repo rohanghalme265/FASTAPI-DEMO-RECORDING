@@ -1,7 +1,10 @@
 from fastapi import FastAPI
 from models import Product
+from database import session, engine
+import database_models
 
 app = FastAPI()
+
 
 @app.get("/")
 def greet():
@@ -18,6 +21,8 @@ products = [
 
 @app.get("/products")
 def get_all_product():
+    db = session()
+    db.query()
     return products
 
 @app.get("/products/{id}")
